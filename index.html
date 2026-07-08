@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise</title>
+
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+#msg{
+margin-top:20px;
+font-size:30px;
+color:green;
+font-weight:bold;
+display:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🎁 Surprise 🎁</h1>
+
+<button onclick="show()">Click Here</button>
+
+<div id="msg">
+🎉 OK da Shyamm 😄 🎉
+</div>
+
+</div>
+
+<script>
+
+function show(){
+document.getElementById("msg").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
